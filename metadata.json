@@ -1,0 +1,6 @@
+{
+  "name": "Dulce & Chile — Menú de Gomitas y Antojos",
+  "description": "Menú claro con precios de gomitas enchiladas, gomitas sin chile, manzanas enchiladas y besos de nuez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
